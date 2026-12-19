@@ -4,23 +4,19 @@ public class Main {
         Room room1 = new Room(101, "Standard", 15000);
         Room room2 = new Room(202, "Deluxe", 25000);
 
-        Guest guest1 = new Guest("Ali", "77011111111");
-        Guest guest2 = new Guest("Dias" +
-                "", "77022222222");
+        Guest guest1 = new Guest("Ali", "77004709544");
+        Guest guest2 = new Guest("Dias", "77078366411");
 
         Booking booking1 = new Booking(1, guest1, room1, 3);
         Booking booking2 = new Booking(2, guest2, room2, 2);
 
-        System.out.println("===== BOOKING 1 =====");
+        System.out.println(" BOOKING 1 ");
         booking1.printInfo();
 
-        System.out.println();
-
-        System.out.println("===== BOOKING 2 =====");
+        System.out.println(" BOOKING 2 ");
         booking2.printInfo();
 
-        System.out.println();
-        System.out.println("===== ROOM PRICE COMPARISON =====");
+        System.out.println(" ROOM PRICE COMPARISON ");
 
         if (room1.getPricePerNight() < room2.getPricePerNight()) {
             System.out.println("Room " + room1.getRoomNumber()
@@ -31,9 +27,7 @@ public class Main {
         } else {
             System.out.println("The rooms have the same price per night.");
         }
-
-        System.out.println();
-        System.out.println("===== TOTAL PRICE COMPARISON =====");
+        System.out.println(" TOTAL PRICE COMPARISON ");
 
         if (booking1.calculateTotalPrice() > booking2.calculateTotalPrice()) {
             System.out.println("Booking 1 is more expensive.");
@@ -42,17 +36,13 @@ public class Main {
         } else {
             System.out.println("Both bookings have the same total price.");
         }
-
-        System.out.println();
-        System.out.println("===== UPDATE BOOKING =====");
+        System.out.println(" UPDATE BOOKING ");
 
         booking1.setNights(4);
 
         System.out.println("Updated nights: " + booking1.getNights());
         System.out.println("Updated total price: "
                 + booking1.calculateTotalPrice() + " KZT");
-
-        System.out.println();
         System.out.println("Total bookings created: "
                 + Booking.getBookingCount());
     }
